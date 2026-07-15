@@ -1,0 +1,31 @@
+[ESP] InitializeOffsets returned 0
+[ESP] Thread started. LocalPlayer=0x11D640 ViewMatrix=0x4DF9FFC EntityList=0x0
+[ESP] Game window hwnd=0x70678
+[ESP] InitializeOffsets returned 0
+[ESP] Thread started. clientBase=0x0 hwBase=0x4AB0000
+[ESP] Offsets: LocalPlayer=0x11D640 ViewMatrix=0x189FFC EntityList=0x0
+[ESP] FindWindowA Valve001 failed, trying Counter-Strike
+[ESP] Game window hwnd=0x0
+[ESP] Critical offsets missing - looping idle (no draw).
+[ESP] InitializeOffsets returned 0
+[ESP] Thread started. clientBase=0xB4C0000 hwBase=0x4AE0000
+[ESP] Offsets: LocalPlayer=0x11D640 ViewMatrix=0x189FFC EntityList=0x0
+[ESP] Game window hwnd=0x130702
+[ESP] Critical offsets missing - looping idle (no draw).
+[ESP] InitializeOffsets returned 0
+[ESP] Thread started. clientBase=0xB4B0000 hwBase=0x4AE0000
+[ESP] Offsets: LocalPlayer=0x11D640 ViewMatrix=0x189FFC EntityList=0x0
+[ESP] wglSwapBuffers hooked at 0x70A107D0
+[ESP] Critical offsets missing - looping idle.
+[ESP] InitializeOffsets returned 0
+[ESP] Thread started. clientBase=0xB4A0000 hwBase=0x4C70000
+[ESP] Offsets: LocalPlayer=0x11D640 ViewMatrix=0x189FFC EntityList=0x0
+[ESP] wglSwapBuffers hooked at 0x6DDD07D0
+[ESP] Critical offsets missing - looping idle.
+[ESP] InitializeOffsets returned 0
+[ESP] Thread started. clientBase=0x5770000 hwBase=0xC390000
+[ESP] Offsets: LocalPlayer=0x11D640 ViewMatrix=0x189FFC EntityList=0x0
+[ESP] wglSwapBuffers hooked at 0x6D8B07D0
+[ESP] Critical offsets missing - looping idle.
+[ESP] InitializeOffsets done. EntityList=0x0 ViewMatrix=0x189FFC
+[ESP] wglSwapBuffers hooked at 0x6D8B07D0
